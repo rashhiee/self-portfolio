@@ -44,7 +44,7 @@ export default function ProjectDetail() {
                             initial={{ opacity: 0, y: 40 }}
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
-                            className="text-7xl md:text-[8rem] lg:text-[10rem] font-serif italic text-[#1a1a2e] leading-[0.85] tracking-tighter"
+                            className="text-5xl sm:text-7xl md:text-[8rem] lg:text-[10rem] font-serif italic text-[#1a1a2e] leading-[0.85] tracking-tighter"
                         >
                             {project.title}
                         </motion.h1>
@@ -119,10 +119,12 @@ export default function ProjectDetail() {
                                 className="pt-8"
                             >
                                 <a
-                                    href="#"
+                                    href={project.url || "#"}
+                                    target={project.url ? "_blank" : undefined}
+                                    rel={project.url ? "noopener noreferrer" : undefined}
                                     className="group inline-flex items-center gap-4 text-[13px] uppercase tracking-[0.3em] font-sans text-[#1a1a2e] hover:opacity-50 transition-opacity"
                                 >
-                                    <span className="border-b border-[#1a1a2e] pb-1">Visit Project</span>
+                                    <span className="border-b border-[#1a1a2e] pb-1">  Visit Project</span>
                                     <motion.span
                                         animate={{ x: [0, 5, 0] }}
                                         transition={{ duration: 1.5, repeat: Infinity }}

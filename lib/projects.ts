@@ -6,6 +6,7 @@ export interface Project {
     description: string;
     techStack: string[];
     year: string;
+    url?: string;
 }
 
 export const projects: Project[] = [
@@ -13,27 +14,30 @@ export const projects: Project[] = [
         title: "Autospace",
         slug: "autospace",
         category: "SaaS · Automotive",
-        image: "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&q=80&w=1600",
-        description: "A full-stack garage management platform with real-time booking, slot allocation, and multi-role dashboards for customers, valets, and managers. Built with Next.js, NestJS, PostgreSQL, and WebSockets.",
-        techStack: ["Next.js", "NestJS", "PostgreSQL", "WebSockets", "Tailwind CSS"],
-        year: "2024",
+        year: "2025-26",
+        image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80&w=1200",
+        description: "A full-stack garage management system built with a microservices architecture, enabling real-time booking, smart slot allocation, geolocation search, and multi-role dashboards for customers, valets, and managers",
+        techStack: ["Next.js", "Nodejs", "PostgreSQL", "RabbitMQ", "Redis", "Stripe"],
+        url: "https://autospace.space/",
     },
     {
         title: "Shoebox",
         slug: "shoebox",
         category: "E-commerce · Gallery",
-        image: "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&q=80&w=1600",
-        description: "A curated sneaker marketplace with gallery-style browsing, wishlist, Stripe checkout, and an admin inventory panel. Built with Next.js, Prisma, and Stripe.",
-        techStack: ["Next.js", "Prisma", "Stripe", "PostgreSQL", "Framer Motion"],
-        year: "2023",
+        year: "2025",
+        image: "/shoe1.jpg",
+        description: "A curated sneaker marketplace with gallery-style browsing, wishlist functionality, Stripe checkout, and an admin inventory panel.",
+        techStack: ["React.js", "Nodejs", "Stripe", "MongoDB", "Tailwind"],
+        url: "https://shoeboxee.duckdns.org/",
     },
     {
         title: "Zanpad",
         slug: "zanpad",
         category: "Productivity · Tool",
-        image: "https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&q=80&w=1600",
-        description: "A collaborative note-taking and task management tool with real-time sync, markdown support, and workspace sharing. Built with React, Node.js, and Redis.",
-        techStack: ["React", "Node.js", "Redis", "Socket.io", "MongoDB"],
-        year: "2023",
+        year: "2025",
+        image: "/notebook1.jpg",
+        description: "A collaborative note-taking and task management tool with real-time sync, markdown support, and workspace sharing.",
+        techStack: ["Next.js", "Node.js", "TypeScript"],
+        url: "https://notepad-phi-nine.vercel.app/dashboard",
     },
 ];

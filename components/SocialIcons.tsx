@@ -1,17 +1,17 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Github, Linkedin, Twitter } from "lucide-react";
+import { FaGithub, FaLinkedin, FaInstagram } from "react-icons/fa";
 
 const socials = [
-    { icon: Github, href: "https://github.com/rashiee", label: "GitHub" },
-    { icon: Linkedin, href: "https://linkedin.com/in/rashiee", label: "LinkedIn" },
-    { icon: Twitter, href: "https://twitter.com/rashiee", label: "Twitter" },
+    { icon: FaGithub, href: "https://github.com/rashhiee", label: "GitHub" },
+    { icon: FaLinkedin, href: "https://linkedin.com/in/rashidpalathingal", label: "LinkedIn" },
+    { icon: FaInstagram, href: "https://instagram.com/mhd.rashiee", label: "Instagram" },
 ];
 
 export default function SocialIcons() {
     return (
-        <div className="fixed right-8 top-1/2 -translate-y-1/2 z-40 hidden lg:flex flex-col gap-10 items-center">
+        <div className="fixed right-3 sm:right-6 lg:right-8 top-1/2 -translate-y-1/2 z-30 flex flex-col gap-6 sm:gap-8 lg:gap-10 items-center scale-[0.8] sm:scale-[0.9] lg:scale-100 origin-right">
             <div className="rotate-90 origin-center translate-y-12 mb-16">
                 <span className="text-[10px] tracking-[0.4em] uppercase font-sans text-[#1a1a2e] opacity-40">
                     FOLLOW ME
